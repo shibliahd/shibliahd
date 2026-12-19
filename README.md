@@ -1,6 +1,6 @@
 ## Hi, I'm Shibli 👋
 
-I'm a data analyst who spent 7+ years in brand and sales. I launched KTM in Bangladesh, ran the Camel launch at JTI, and managed brands like Royal Enfield. Now I use SQL, Excel and Power BI to answer the same business questions with data.
+I'm a data analyst who spent 8+ years in tech, brand and sales. I launched KTM in Bangladesh, ran the Camel launch at JTI, and managed brands like Royal Enfield. Now I use SQL, Excel and Power BI to answer the same business questions with data.
 
 I'm finishing an MBA in Management Information Systems and I'm based in California.
 
