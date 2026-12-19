@@ -16,6 +16,7 @@ I'm finishing an MBA in Management Information Systems and I'm based in Californ
 |---|---|---|
 | [E-commerce Delivery Analysis](https://github.com/shibliahd/ecommerce-delivery-analysis) | 100K real orders: late deliveries drop reviews from 4.3 to about 2 stars; 97% of customers buy once | MySQL · 6-table joins · window functions |
 | [FMCG Sales Analysis](https://github.com/shibliahd/fmcg-sales-analysis) | 190K sales records: top products, seasonality and promotion lift (+95%) | MySQL · window functions · CTEs |
+| [US Motorcycle Price Analysis](https://github.com/shibliahd/us-motorcycle-price-analysis) | 7,628 dealer listings: how fast bikes lose value by brand, type, age and miles | Python · MySQL · string parsing · medians |
 | [Marketing Campaign Analysis](https://github.com/shibliahd/marketing-campaign-analysis) | Who says yes to campaigns: past responders respond 7x more | MySQL · data cleaning · NTILE |
 | [Bank Telemarketing Analysis](https://github.com/shibliahd/bank-telemarketing-analysis) | When extra sales calls stop paying off | MySQL · CASE bands · RANK |
 | [Supply Chain Excel Dashboard](https://github.com/shibliahd/supply-chain-excel-dashboard) | Supplier quality, stock risk and shipping costs | Excel · SUMIFS · INDEX/MATCH · charts |
