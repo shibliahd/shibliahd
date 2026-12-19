@@ -4,6 +4,8 @@ I'm a data analyst who spent 7+ years in brand and sales. I launched KTM in Bang
 
 I'm finishing an MBA in Management Information Systems and I'm based in California.
 
+🌐 **Website:** [shibliahd.github.io](https://shibliahd.github.io)
+
 ### Tools
 
 **SQL** (MySQL, PostgreSQL) · **Excel** (PivotTables, XLOOKUP, Power Query) · **Power BI** (DAX, data modeling) · **Python** (learning)
