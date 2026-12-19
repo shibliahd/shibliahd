@@ -12,7 +12,7 @@ I'm finishing an MBA in Management Information Systems and I'm based in Californ
 
 | Project | What it answers | Tools |
 |---|---|---|
-| [FMCG Sales Analysis](https://github.com/shibliahd/fmcg-sales-analysis) | Which products, regions and months drive revenue | MySQL · Excel · Power BI |
+| [FMCG Sales Analysis](https://github.com/shibliahd/fmcg-sales-analysis) | 190K sales records: top products, seasonality and promotion lift (+95%) | MySQL · window functions · CTEs |
 
 ### What I'm learning now
 
